@@ -7,3 +7,4 @@
 # Useful Links
 * Fundamentals of machine learning - http://www.cse.cuhk.edu.hk/~cslui/csci3320.html
 * References Presented at the DMA Analytics - http://thedma.org/wp-content/uploads/Machine-Learning-References.pdf
+* Machine learning - http://thor.info.uaic.ro/~ciortuz/SLIDES/ml0.pdf
