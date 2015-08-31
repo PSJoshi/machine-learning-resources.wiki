@@ -10,5 +10,5 @@
 * Machine learning - http://thor.info.uaic.ro/~ciortuz/SLIDES/ml0.pdf
 
 # Interesting Videos
-[Bayesian Statistical Analysis using Python](https://www.youtube.com/watch?v=vOBB_ycQ0RA)
-[Machine learning with Scikit-Learn](https://www.youtube.com/watch?v=L7R4HUQ-eQ0)
+* [Bayesian Statistical Analysis using Python](https://www.youtube.com/watch?v=vOBB_ycQ0RA)
+* [Machine learning with Scikit-Learn](https://www.youtube.com/watch?v=L7R4HUQ-eQ0)
