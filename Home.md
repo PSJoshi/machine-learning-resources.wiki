@@ -12,3 +12,11 @@
 # Interesting Videos
 * [Bayesian Statistical Analysis using Python](https://www.youtube.com/watch?v=vOBB_ycQ0RA)
 * [Machine learning with Scikit-Learn](https://www.youtube.com/watch?v=L7R4HUQ-eQ0)
+
+# Natural language processing (NLP) libraries:
+* Stanford coreNLP - http://stanfordnlp.github.io/CoreNLP/
+* NLP library - http://www.nltk.org/
+
+# Word vectors :
+* Google's word2vec - https://code.google.com/archive/p/word2vec/
+* Stanford's GloVe - http://nlp.stanford.edu/projects/glove/
