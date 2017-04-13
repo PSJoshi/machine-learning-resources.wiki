@@ -20,3 +20,13 @@
 # Word vectors :
 * Google's word2vec - https://code.google.com/archive/p/word2vec/
 * Stanford's GloVe - http://nlp.stanford.edu/projects/glove/
+
+# Python pandas
+* Python datascience handbook - https://github.com/jakevdp/PythonDataScienceHandbook
+* Modern Pandas - https://tomaugspurger.github.io/modern-1.html
+* Method Chaining - https://tomaugspurger.github.io/method-chaining.html
+* Indexes - https://tomaugspurger.github.io/modern-3-indexes.html
+* Fast Pandas - https://tomaugspurger.github.io/modern-4-performance.html
+* Tidy Data - https://tomaugspurger.github.io/modern-5-tidy.html
+* Visualization - https://tomaugspurger.github.io/modern-6-visualization.html
+* Time Series - https://tomaugspurger.github.io/modern-7-timeseries.html
